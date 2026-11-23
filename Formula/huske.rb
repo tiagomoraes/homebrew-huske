@@ -3,8 +3,8 @@ class Huske < Formula
 
   desc "Always-on terminal audio recorder and local transcription app"
   homepage "https://github.com/tiagomoraes/huske"
-  url "https://files.pythonhosted.org/packages/e3/73/3ddcacda813fd56c6f8adeba52df9f70ae2d21e616af44924e58fd99854f/huske-0.15.1.tar.gz"
-  sha256 "27b01e7124bcf27b777d8279beba05f5a4b81bf46f909d83b6080a229694713c"
+  url "https://files.pythonhosted.org/packages/28/76/6cc90e458ee374bf342f8806d847c4adcb50fdb2d630739456bd7b91913a/huske-0.15.2.tar.gz"
+  sha256 "e47dd7a6e1b04f6eff8e7aec9d63c540e2d3ef82d5c76e088bc090b1daf7f3c7"
   license "MIT"
   head "https://github.com/tiagomoraes/huske.git", branch: "develop"
 
@@ -187,8 +187,8 @@ class Huske < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl"
-    sha256 "f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979"
+    url "https://files.pythonhosted.org/packages/53/7b/678c8fbd372ff96375ac0bbdd20b78f20ef8ba6ca5966c49548fa5886557/filelock-4.3.1-py3-none-any.whl"
+    sha256 "79e43df8e9fe509cd83a3899a7c186c8077cbbe4d200a1ed3705c2f3bb6bc487"
   end
 
   resource "fsspec" do
@@ -267,8 +267,8 @@ class Huske < Formula
   end
 
   resource "charset-normalizer" do
-    url "https://files.pythonhosted.org/packages/91/da/3c5a7798c046df7d2d68ad653cf5b6c5a8bfee225055a843c6f2f42aac1a/charset_normalizer-3.5.2-cp313-cp313-macosx_10_13_universal2.whl"
-    sha256 "6045373d5a89a5ec71afde535db987ca28e76dfa276c2d4c818265b375d4b055"
+    url "https://files.pythonhosted.org/packages/75/59/47eca4000f8367014c2e1be786aa82bd8702120f24749853e6297eb8217b/charset_normalizer-3.5.3-cp313-cp313-macosx_10_13_universal2.whl"
+    sha256 "499e4bbeb1e79b14756311a1d12cb88112f244423e152d80981d9bcaff3279fa"
   end
 
   resource "urllib3" do
