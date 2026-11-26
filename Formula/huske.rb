@@ -3,8 +3,8 @@ class Huske < Formula
 
   desc "Always-on terminal audio recorder and local transcription app"
   homepage "https://github.com/tiagomoraes/huske"
-  url "https://files.pythonhosted.org/packages/28/76/6cc90e458ee374bf342f8806d847c4adcb50fdb2d630739456bd7b91913a/huske-0.15.2.tar.gz"
-  sha256 "e47dd7a6e1b04f6eff8e7aec9d63c540e2d3ef82d5c76e088bc090b1daf7f3c7"
+  url "https://files.pythonhosted.org/packages/dd/31/8fbd3952e0580de4df1074444acbb121462688802f13751a9baa61155969/huske-0.15.3.tar.gz"
+  sha256 "2d4082054adfb3ed08b14bd132dde8bf8b2e2d8160312d8c6b8ea789411960fb"
   license "MIT"
   head "https://github.com/tiagomoraes/huske.git", branch: "develop"
 
@@ -22,13 +22,13 @@ class Huske < Formula
   end
 
   resource "mlx" do
-    url "https://files.pythonhosted.org/packages/e8/b1/33ca08f84550fd512f28b84055ff00631ef2ce83011ac2bbc171ffec7bbb/mlx-0.32.4-cp313-cp313-macosx_26_0_arm64.whl"
-    sha256 "ef130e3da895c85374b11a6c389acb122893f2ffcbed826b8b62fd45a20b7ad6"
+    url "https://files.pythonhosted.org/packages/8f/39/b8604a19abade2cd0887c43a69e9ff49c11b1f96e865b5e661e81acdf0f0/mlx-0.32.5-cp313-cp313-macosx_26_0_arm64.whl"
+    sha256 "3796189c8f94b1bc4380ded80ea4edafb595ee76d54ee72710037fa0888c83ca"
   end
 
   resource "mlx-metal" do
-    url "https://files.pythonhosted.org/packages/2a/d6/4340ed6e184f71693d7f531c9ae55d677451351245760d71f8dd714dcbe5/mlx_metal-0.32.4-py3-none-macosx_26_0_arm64.whl"
-    sha256 "514df92d41a286895d2564b4b18f4da45096bd7a4a0c47e1042f345ad5a7f936"
+    url "https://files.pythonhosted.org/packages/e7/a3/d8420d6f61fb704fd14be453eb1993baa01310155783c128739db3d7acd7/mlx_metal-0.32.5-py3-none-macosx_26_0_arm64.whl"
+    sha256 "b63657c86bcdce634536717b2415464da7b944ef09134cb96e90b3dc8ad043eb"
   end
 
   resource "numpy" do
@@ -52,28 +52,28 @@ class Huske < Formula
   end
 
   resource "pyobjc-framework-CoreAudio" do
-    url "https://files.pythonhosted.org/packages/22/6f/6ea75770efb93f085575fdb3c4a558ba3da54044a93f704d8b0b480d15f6/pyobjc_framework_coreaudio-13.0-cp313-cp313-macosx_10_13_universal2.whl"
-    sha256 "20060891c83449b411201a1e985f3b6b0554be4021f57c417a666ac19d18d590"
+    url "https://files.pythonhosted.org/packages/77/12/bb6752845848d156a149fffce28704811b425d4ff207f067141006256ce0/pyobjc_framework_coreaudio-13.1-cp313-cp313-macosx_10_13_universal2.whl"
+    sha256 "a4bf9b4a66b3ca88a5e6324c924605999e6907136110675a149dd5b8257f6a8c"
   end
 
   resource "pyobjc-core" do
-    url "https://files.pythonhosted.org/packages/d8/42/7b31511491d966b64183dfab325f022098e06e90c19a9cc8540de4f32588/pyobjc_core-13.0-cp313-cp313-macosx_10_13_universal2.whl"
-    sha256 "f29f7cdb3969268716017ada9516b94f6dd1c66c2e415274b5ac1169440da1a4"
+    url "https://files.pythonhosted.org/packages/72/7b/a7302a7acbca02a4ee074825ce03a4dafac769f2a7ab147d6eb45181a9b6/pyobjc_core-13.1-cp313-cp313-macosx_10_13_universal2.whl"
+    sha256 "1afdf8c1b153c34f21fe1ec55638752bc319e44cc323b56c3ff330e8e2b4b80c"
   end
 
   resource "pyobjc-framework-Cocoa" do
-    url "https://files.pythonhosted.org/packages/01/b0/cb28ff4474a2f07bb9b64751112b3b40c421755297749c70810f4cadfc24/pyobjc_framework_cocoa-13.0-cp313-cp313-macosx_10_13_universal2.whl"
-    sha256 "bb0bcba2e4e9d05af875306e0e055cfc2f152fd602d5f2f1a54490adebebcd34"
+    url "https://files.pythonhosted.org/packages/f5/71/afdc9f7c89a5448538ce362c2d4d4592669fe2e13367be84cdd70a0d8ca1/pyobjc_framework_cocoa-13.1-cp313-cp313-macosx_10_13_universal2.whl"
+    sha256 "a1c1de3cdb469d66a7514a4c038f41eb8410f8ae1bbaf5fc56a297cd1607bf7a"
   end
 
   resource "pyobjc-framework-CoreMedia" do
-    url "https://files.pythonhosted.org/packages/23/a8/e6d3d7035f73f81b8f5ac90a74d93a6ca79def4042d91b5b7f6623443c3c/pyobjc_framework_coremedia-13.0-cp313-cp313-macosx_10_13_universal2.whl"
-    sha256 "59fbca3e5e4847af06a56dd88b7bd57963f313520b5e3284bbd258356b14a368"
+    url "https://files.pythonhosted.org/packages/df/27/f0c04acafac25bf624c1735dd959b118957de259835529ed7f15f6339995/pyobjc_framework_coremedia-13.1-cp313-cp313-macosx_10_13_universal2.whl"
+    sha256 "f6988a4ca64eadc192a2eafbb008364d5fefa4244572c5c24f0108b34991dffa"
   end
 
   resource "pyobjc-framework-ScreenCaptureKit" do
-    url "https://files.pythonhosted.org/packages/bc/d2/c33c04584694aea2461977d98f728e6532ca21057ac89c1685521e0de38d/pyobjc_framework_screencapturekit-13.0-cp313-cp313-macosx_10_13_universal2.whl"
-    sha256 "5d66c6633518d6ab1f61cce6ac5326da31f4a0f352b0552deb83981ddc481966"
+    url "https://files.pythonhosted.org/packages/7b/61/95e4635fa50ea635dd3e7a509821a2d398cfec1ef951f36727019df76df8/pyobjc_framework_screencapturekit-13.1-cp313-cp313-macosx_10_13_universal2.whl"
+    sha256 "99deee0170548ccabde361872569e866ea3e2c80890798c4cc946a274ad7a4a7"
   end
 
   resource "PyYAML" do
@@ -132,8 +132,8 @@ class Huske < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/62/f3/864dcb0e165b52e9f75aa3c7e0aeeb9876f139c66eb14d87856bb173b0fa/typer-0.29.2-py3-none-any.whl"
-    sha256 "f30731f8ca758368b836b3714872e58e395cef8fcaff918c853b1969ed5274e7"
+    url "https://files.pythonhosted.org/packages/d9/43/a3e7ce867dc4fa852f4223ada99d29bc9ba5faf32496b63ec587cd10a0d7/typer-0.29.3-py3-none-any.whl"
+    sha256 "1fd37275046faecc86caa2e0e313978c10db71533fc0fe1a48f4e03a60efc23c"
   end
 
   resource "annotated-doc" do
@@ -202,8 +202,8 @@ class Huske < Formula
   end
 
   resource "packaging" do
-    url "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl"
-    sha256 "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+    url "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl"
+    sha256 "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
   end
 
   resource "tqdm" do
@@ -257,8 +257,8 @@ class Huske < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/4e/b4/d3de2b971baa718a8f47b240e6051ee0c1fd95d681ce44cd18109d33141e/regex-2026.11.19-cp313-cp313-macosx_11_0_arm64.whl"
-    sha256 "e1dfacd322bc5d76b4f65c5f7b632c89311a8c48d199c5b5b73231e4d7fb0103"
+    url "https://files.pythonhosted.org/packages/37/39/ae48fae5f7a2576b829dee35e231c9d48e51357f37780989b02601a0174e/regex-2026.11.25-cp313-cp313-macosx_11_0_arm64.whl"
+    sha256 "e8f3c8b122c5ba50de9469c4aeb77ca0b12ea20cc7162a463eb9b0028b20c916"
   end
 
   resource "requests" do
@@ -312,8 +312,8 @@ class Huske < Formula
   end
 
   resource "dacite" do
-    url "https://files.pythonhosted.org/packages/94/35/386550fd60316d1e37eccdda609b074113298f23cef5bddb2049823fe666/dacite-1.9.2-py3-none-any.whl"
-    sha256 "053f7c3f5128ca2e9aceb66892b1a3c8936d02c686e707bee96e19deef4bc4a0"
+    url "https://files.pythonhosted.org/packages/07/37/b65fe29f4dd0edb6c550916439bda4b351f1bda385740ebe29a4fcc1fead/dacite-1.9.3-py3-none-any.whl"
+    sha256 "709a5ce19b3e888ddc488aa07c3cb6c9829197645e5ecd4e517a7cc1d9f40529"
   end
 
   resource "decorator" do
@@ -424,8 +424,8 @@ class Huske < Formula
   end
 
   resource "transformers" do
-    url "https://files.pythonhosted.org/packages/a4/6c/0a5b01b84e605e811f25d091262f199894c0839dcd7f2a289254cf7a16a7/transformers-5.24.0-py3-none-any.whl"
-    sha256 "ff5ebedf9359f94bb63772b6380eba6e7104d010cbbb2cb82c788817ea7486f6"
+    url "https://files.pythonhosted.org/packages/1c/45/8aa25aeec09086bfd5fa094b91917ff52025c55907363fc94022eac4a0df/transformers-5.24.1-py3-none-any.whl"
+    sha256 "505b39d3e45a3715f3acb81b858eb245ce1a462373b7f99e26f0dcd41ed4cd0f"
   end
 
   def install
