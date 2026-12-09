@@ -3,8 +3,8 @@ class Huske < Formula
 
   desc "Always-on terminal audio recorder and local transcription app"
   homepage "https://github.com/tiagomoraes/huske"
-  url "https://files.pythonhosted.org/packages/7e/76/eff27a97e2c18389aaa9bfa2c30eea6037a2cc42686c5b49dee3f9d465c6/huske-0.16.0.tar.gz"
-  sha256 "095b64a7a81c0065d8c6d4dfe5cd194b98835dacbcd8df6447c47bf3017640d5"
+  url "https://files.pythonhosted.org/packages/91/d3/9cdd37c200942d896e6ba541b23ed3607cc95db8f4af378d6687947f0899/huske-0.16.1.tar.gz"
+  sha256 "f2bbc28558ffbfd804383da7f583fcf30a9c95799b78531607f54af95d1a3b20"
   license "MIT"
   head "https://github.com/tiagomoraes/huske.git", branch: "develop"
 
@@ -167,8 +167,8 @@ class Huske < Formula
   end
 
   resource "hf-xet" do
-    url "https://files.pythonhosted.org/packages/d4/f2/ef25e2085e92dcaeaa675331e443923aed2006f6fe2d984e15d8b8d40766/hf_xet-1.8.0-cp38-abi3-macosx_11_0_arm64.whl"
-    sha256 "3e8934784425781f0f779b91044df441f3a7af4dab47375d7e3aeaecbb8eecb4"
+    url "https://files.pythonhosted.org/packages/9a/81/e58d9a7790b05d6a8cbcc542780ebef1683595b67a7be077454693d609e8/hf_xet-1.8.2-cp38-abi3-macosx_11_0_arm64.whl"
+    sha256 "64917f32e5e92494afec745d5cdaddf0cd9a3dbb7939eeb1b223c5a5e108457e"
   end
 
   resource "httpx2" do
@@ -187,8 +187,8 @@ class Huske < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/89/27/26e0ff3ad56081f0b33527ca308ff7ca75bbb6783013f63ba4f1f6cfa894/filelock-4.3.3-py3-none-any.whl"
-    sha256 "a03c1dac54ffe24bd0e8478b37aa19d8f89186a9ccc90e2acac88ad809deb3b3"
+    url "https://files.pythonhosted.org/packages/b1/af/702b9af161ea5a01c5317d045c2197ffa16e7930baf6af2eb624703be4ac/filelock-4.4.1-py3-none-any.whl"
+    sha256 "ad75cb203ffab4d77b81f1f11fa50bde1000738861b75e86aa28e101c2616e97"
   end
 
   resource "fsspec" do
@@ -257,8 +257,8 @@ class Huske < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/05/db/d05fbd9c7f309877c7fcf6db985bf0f6c359a71457fe92eba82fe83c38e9/regex-2026.12.6-cp313-cp313-macosx_11_0_arm64.whl"
-    sha256 "5c0b709b261cc56bad049cd4b977eb0c223d5649bd49ab37b3d669ed1d9176d9"
+    url "https://files.pythonhosted.org/packages/13/91/f567252ddda1383800740d7a265b2b7ea81f8bc272f5781082d67f179809/regex-2026.12.8-cp313-cp313-macosx_11_0_arm64.whl"
+    sha256 "1fc79abeae0058ebd3092939f2b1d1e6d28c810de76dc41c825df99953134e15"
   end
 
   resource "requests" do
