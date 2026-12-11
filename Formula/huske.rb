@@ -3,8 +3,8 @@ class Huske < Formula
 
   desc "Always-on terminal audio recorder and local transcription app"
   homepage "https://github.com/tiagomoraes/huske"
-  url "https://files.pythonhosted.org/packages/91/d3/9cdd37c200942d896e6ba541b23ed3607cc95db8f4af378d6687947f0899/huske-0.16.1.tar.gz"
-  sha256 "f2bbc28558ffbfd804383da7f583fcf30a9c95799b78531607f54af95d1a3b20"
+  url "https://files.pythonhosted.org/packages/bb/4a/11d41a297bfdc1125e182c52b6d00831761faed1ba97cb1a178deb1a688a/huske-0.17.0.tar.gz"
+  sha256 "90dd6abbe0ded79bc76bbf0d875b13be448924487892b9fde244daef1003fb89"
   license "MIT"
   head "https://github.com/tiagomoraes/huske.git", branch: "develop"
 
@@ -162,8 +162,8 @@ class Huske < Formula
   end
 
   resource "huggingface-hub" do
-    url "https://files.pythonhosted.org/packages/c1/ef/3987f7d9ac4af5b5c2b357af7b3a8c3fb5e54a06f41969faf2270737c992/huggingface_hub-2.6.0-py3-none-any.whl"
-    sha256 "d3b9bd106a477dc45cff89c2dff8877ea5bb6938c0b8427dba02a8a7f6fcbe79"
+    url "https://files.pythonhosted.org/packages/e7/1d/f38f1969e053cca5392d8dd6582f945df1d8a11ea32e9364a337c0c859aa/huggingface_hub-2.7.0-py3-none-any.whl"
+    sha256 "25ba03433b07d6283d9e2e44dec70dc81995018c2800d72653dcb2ec2a2f8ad6"
   end
 
   resource "hf-xet" do
@@ -187,8 +187,8 @@ class Huske < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/b1/af/702b9af161ea5a01c5317d045c2197ffa16e7930baf6af2eb624703be4ac/filelock-4.4.1-py3-none-any.whl"
-    sha256 "ad75cb203ffab4d77b81f1f11fa50bde1000738861b75e86aa28e101c2616e97"
+    url "https://files.pythonhosted.org/packages/44/5d/bbfbb4081910aea682908901ccceb34158e6bc97f575c75e9841b4037946/filelock-4.5.1-py3-none-any.whl"
+    sha256 "45cc800b5371a30a688357e39462584ea36dfacc1409aa6e9fc384de395922aa"
   end
 
   resource "fsspec" do
@@ -217,8 +217,8 @@ class Huske < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl"
-    sha256 "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"
+    url "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl"
+    sha256 "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
   end
 
   resource "certifi" do
@@ -257,8 +257,8 @@ class Huske < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/13/91/f567252ddda1383800740d7a265b2b7ea81f8bc272f5781082d67f179809/regex-2026.12.8-cp313-cp313-macosx_11_0_arm64.whl"
-    sha256 "1fc79abeae0058ebd3092939f2b1d1e6d28c810de76dc41c825df99953134e15"
+    url "https://files.pythonhosted.org/packages/b1/8a/118cd1e119f63934a97fe6f45d841ba8a56a6a1f904609f9fd8a0b11d1a9/regex-2026.12.10-cp313-cp313-macosx_11_0_arm64.whl"
+    sha256 "1c892df4f550b6d2e3c624fff048f15cf55c96cf64ecaec4dd287dfa779654f1"
   end
 
   resource "requests" do
@@ -317,8 +317,8 @@ class Huske < Formula
   end
 
   resource "parakeet-mlx" do
-    url "https://files.pythonhosted.org/packages/d9/b4/2d95239546f50db0c3419ee33405d85a7f7407d11c6de19aa0a373d83887/parakeet_mlx-0.8.0-py3-none-any.whl"
-    sha256 "8055de83bb75097d3286ce68168356db9abe72431bd8c0b719bc5661ec5b2f0c"
+    url "https://files.pythonhosted.org/packages/37/0b/8dc25bea5e7692abdfe157c17746a5345c144103bff6481bbf07b07a60ef/parakeet_mlx-0.8.1-py3-none-any.whl"
+    sha256 "cd3cfcd4bfb3cd2ecf6918dc44dbb2ae81a624c020b3afe811544a0cf6e7e889"
   end
 
   resource "soxr" do
@@ -349,8 +349,8 @@ class Huske < Formula
   end
 
   resource "protobuf" do
-    url "https://files.pythonhosted.org/packages/32/72/98342feb672507c8f3a69e34b4fa8961f608edba5c1a48a6f47156d92cb5/protobuf-7.36.2-cp310-abi3-macosx_10_9_universal2.whl"
-    sha256 "cbc70b17ee27e28894c7fee8bb04be1abead49e936bc70eb60052531eee2079e"
+    url "https://files.pythonhosted.org/packages/53/e5/f82eb3a0ea14f7894eaa586320f3b62765365c2b49de1669836f2bc1f697/protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl"
+    sha256 "707d3e47a92fa0756dba406fef964afd19b43983dbeb95fda408c9915b78cd18"
   end
 
   resource "safetensors" do
@@ -379,8 +379,8 @@ class Huske < Formula
   end
 
   resource "transformers" do
-    url "https://files.pythonhosted.org/packages/aa/4a/8685d77929f94747517cb0ecbb0262ebbe9e2888c5655353a97126dad7c3/transformers-5.27.0-py3-none-any.whl"
-    sha256 "ce1887eb0c67d2d2a9fb7638c3f979a4b0619845ac9343a88a0c3bf7068d3b84"
+    url "https://files.pythonhosted.org/packages/07/b3/ddfec4c96dec0665e71b5d3df9137959e934888d392fa491532b90e8ba12/transformers-5.27.1-py3-none-any.whl"
+    sha256 "fa82934c056b7cbec8f5db14b2a9ed6ea80ca9e61594f35e434ce208ed5f3ca8"
   end
 
   def install
